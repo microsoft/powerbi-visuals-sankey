@@ -29,10 +29,11 @@ jobs:
       with:
         fetch-depth: 2
 
-    - name: Use Node.js 18
-      uses: actions/setup-node@7c12f8017d5436eb855f1ed4399f037a36fbd9e8 # v2.5.2
+    - name: Use Node.js 20
+      uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
       with:
-        node-version: 18.x
+        node-version: 20.x
+        cache: npm
 
     - name: Install Dependencies
       run: npm ci
